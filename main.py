@@ -183,7 +183,7 @@ with tab3:
             return x
 
     # Example usage
-    display = display.applymap(try_convert_to_float)
+    display = display.map(try_convert_to_float)
 
     # Create a Styler that formats floats with commas and no decimals
     styled_df = display.style.format(
